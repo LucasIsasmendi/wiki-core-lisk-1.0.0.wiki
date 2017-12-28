@@ -23,7 +23,7 @@ The queues that compound the transaction pool process flow are:
 
 Transactions can be added to the pool only through API (public and peer).
 
-[[https://github.com/LucasIsasmendi/wiki-core-lisk-1.0.0/blob/master/images/wiki/tx-pool/queues.png]]
+[[https://github.com/LucasIsasmendi/wiki-core-lisk-1.0.0/blob/master/images/wiki/tx-pool/queues_100p.png]]
 
 ## Use Cases
 
