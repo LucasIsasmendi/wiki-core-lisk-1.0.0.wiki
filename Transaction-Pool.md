@@ -33,7 +33,7 @@ Jobs are schedule based on config parameters.
 
 * **Add**:
   - queueTransaction
-  -
+  - processUnconfirmedTransaction
   -
 * **Delete**:
   - removeUnconfirmedTransaction
@@ -56,7 +56,7 @@ Jobs are schedule based on config parameters.
   - getMergedTransactionList
 
 * **Process**:
-  - processUnconfirmedTransaction
+  -
   -
   -
 
