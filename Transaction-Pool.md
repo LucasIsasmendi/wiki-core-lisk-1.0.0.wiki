@@ -25,6 +25,13 @@ Transactions can be added to the pool only through API (public and peer).
 
 [[https://github.com/LucasIsasmendi/wiki-core-lisk-1.0.0/blob/master/images/wiki/tx-pool/queues_100p.png]]
 
+### Jobs
+Jobs are schedule based on config parameters.
+* `transactionPoolNextBundle`: runs `processBundled` every broadcasts.broadcastInterval period, which gets transactions from **bundled** and after verify, validate and broadcast, move them to **queued** or **multisignature** list based on transaction type.
+* `transactionPoolNextExpiry`: runs `expireTransactions` every 30000 seconds, which discard all expired transactions from **unconfirmed**, **queued** and **multisignature**. Transaction time out is based on transaction type.
+
+### Methods
+
 ## Use Cases
 
 ...
