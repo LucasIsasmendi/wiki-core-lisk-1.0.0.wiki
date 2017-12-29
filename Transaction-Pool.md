@@ -32,6 +32,22 @@ Jobs are schedule based on config parameters.
 
 ### Methods
 
+* **Add**:
+  - queueTransaction
+  -
+  -
+* **Delete**:
+  - expireTransactions
+  -
+* **Query**:
+  - getUsage
+  -
+  -
+  -
+* **Process**:
+  -
+  -
+
 ## Use Cases
 
 ...
