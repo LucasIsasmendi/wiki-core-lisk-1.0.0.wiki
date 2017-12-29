@@ -21,8 +21,6 @@ The queues that compound the transaction pool process flow are:
 * **Multisignature**: when transaction is multisignature and pending signatures.
 * **Unconfirmed**: block creation will include these transactions.
 
-Transactions can be added to the pool only through API (public and peer).
-
 [[https://github.com/LucasIsasmendi/wiki-core-lisk-1.0.0/blob/master/images/wiki/tx-pool/queues_100p.png]]
 
 ### Jobs
