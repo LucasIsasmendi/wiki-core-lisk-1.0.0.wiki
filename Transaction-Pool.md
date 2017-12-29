@@ -10,8 +10,9 @@ Is responsible to broadcast transactions to other peers.
 
 ## Main Functionalities
 
-* Verify transaction.
-* Process transaction.
+* Verify transactions.
+* Process transactions.
+* Expire transactions.
 
 ## Components
 
