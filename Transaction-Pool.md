@@ -27,7 +27,7 @@ The queues that compound the transaction pool process flow are:
 ### Jobs
 Jobs are schedule based on config parameters.
 * `transactionPoolNextBundle`: runs `processBundled` every broadcasts interval period (5 seconds default configuration), which gets transactions from **bundled** and after verify, validate and broadcast, move them to **queued** or **multisignature** list based on transaction type.
-* `transactionPoolNextExpiry`: runs `expireTransactions` every 30 seconds, which discard all expired transactions from **unconfirmed**, **queued** and **multisignature**. 
+* `transactionPoolNextExpiry`: runs `expireTransactions` every 30 seconds, which discard all expired transactions from **unconfirmed**, **queued** and **multisignature** queues. 
 
 Transaction time out is based on transaction type:
   - Multisignature(type 4): lifetime field, value is in hours.
