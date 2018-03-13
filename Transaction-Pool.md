@@ -38,33 +38,36 @@ Jobs are schedule based on config parameters.
 
 * **Add**:
   - queueTransaction
-  - processUnconfirmedTransaction
-  -
+  - addQueuedTransaction
+  - addBundledTransaction
+  - addMultisignatureTransaction
+  - 
 * **Delete**:
+  - removeQueuedTransaction
   - removeUnconfirmedTransaction
-  -
+  - removeBundledTransaction
   - expireTransactions
 * **Query**:
 
   By id
-
   - transactionInPool
   - getUnconfirmedTransaction
   - getQueuedTransaction
   - getMultisignatureTransaction
-
+ 
   By list
-
   - getUnconfirmedTransactionList
   - getQueuedTransactionList
   - getMultisignatureTransactionList
   - getMergedTransactionList
 
 * **Process**:
-  -
-  -
-  -
-
+  - processBundled
+  - processUnconfirmedTransaction
+  - fillPool
+* **Undo**:
+  - undoUnconfirmedList
+  - 
 ## Use Cases
 
 ...
